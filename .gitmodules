@@ -1,0 +1,3 @@
+[submodule "mcu-abstraction-layer"]
+	path = mcu-abstraction-layer
+	url = git@github.com:leslieengineer/mcu-abstraction-layer.git
